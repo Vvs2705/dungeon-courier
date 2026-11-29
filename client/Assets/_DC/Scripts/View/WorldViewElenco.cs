@@ -11,7 +11,7 @@ namespace DC
     /// - Regiao 2 com as folhas prontas (RENDER_SPRITES): `goblin_mineiro` (Run persegue, Walk recua de frente, Throw com a soltura no
     ///   quadro 7 e a picareta em arco ate o circulo, Sleep/Wake, Hit), `toupeira` e `rainha_toupeira` (por baixo = sem corpo e rastro de
     ///   terra; Emerge no Strike; Swipe com impacto no 6; Call no Summon), `golem` (Slam com impacto no 5, Charge, Walk, Stun; brilho ciano
-    ///   do ponto fraco desenhado NAS COSTAS pela frente do Core, porque o modelo tem a gema no peito), props `sapo`, `besouro`, `vagonete`
+    ///   do ponto fraco NAS COSTAS pela frente do Core, sobre os cristais do golem v2), props `sapo`, `besouro`, `vagonete`
     ///   animados por codigo (o vagonete some no tunel).
     /// - Regiao 3: `esqueleto` (Attack, Rise no EnemyRevive, a pilha de ossos no ultimo quadro do Collapse), `aranha`/`viuva` com a pose
     ///   `_empinada` no aviso (cuspe, mordida, leque, fio, despencar), `fantasma`; `mumia` (Grab, Hold), `gargula` (Statue, Wake, Dive, Perch;
@@ -408,9 +408,10 @@ namespace DC
         }
 
         /// <summary>Dragao: quadro da boca aberta no Breath (o 4o de 7). Golem: ponto fraco das costas na folha (RENDER_SPRITES §7, px da
-        /// celula de 448 a partir do pivo; W = de perfil olhando para a esquerda, E = espelho).</summary>
+        /// celula de 448 a partir do pivo; W = de perfil olhando para a esquerda, E = espelho). Golem v2 do lote do prazo (2026-11-28):
+        /// centro dos cristais ciano medido no quadro 0 do Idle de cada direcao.</summary>
         const int BreathOpen = 3;
-        static readonly Vector2 GolemWeakS = new Vector2(0f, 132f), GolemWeakW = new Vector2(42f, 96f), GolemWeakN = new Vector2(0f, 60f);
+        static readonly Vector2 GolemWeakS = new Vector2(0f, 143f), GolemWeakW = new Vector2(13f, 134f), GolemWeakN = new Vector2(0f, 118f);
 
         static readonly string[] MinerThrow = { "Throw" }, KoboldToss = { "Toss", "Throw" }, SummonClip = { "Summon", "Call", "Roar" },
             AtkSkeleton = { "Attack" }, AtkMummy = { "Grab", "Attack" }, AtkGargoyle = { "Dive", "Wake" }, AtkNecro = { "Cast" },

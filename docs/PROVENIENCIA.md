@@ -568,6 +568,11 @@ Os FBX de entrada são cópias de `arte/tripo/` em `%TEMP%\dc_in\` (caminho curt
 - As outras 5 roupas (noturno, real, explorador, forja, fantasma) e o coveiro: `roupas_2d.py`, a mesma troca de matiz (`roupas_cor.recolor`) aplicada direto na folha nova do `courier`, porque o render é de luz flat.
 - `ladrao`: `saco_ladrao.py -- <ladrao.fbx> arte/roupas/ladrao_saco.blend 0.7`. O saco de estopa (vértices com cor de estopa atrás do tronco) se aproxima das costas ×0,7 (feedback "o saco do ladrão domina").
 
+**Lote do prazo do Tripo (2026-11-28), 0 crédito no render.** Malhas do `docs/LOTE_PRAZO_29.md` (linhas no `LOTE_PRAZO_29.csv`, conta paga, geração privada), modelos em `arte/tripo/_prazo29/<id>/<id>_rig_v01_fbx_mixamo_2k.zip` (fora do git; SHA-256, 16 primeiros: golem `c93c9b6e7961e884`, noturno `fc011a27a9909b70`, real `dd29b61a12ace036`, explorador `5cfcb790cdb57e61`, forja `37fe526dfde774ce`, mineiro `cf2bc04bae8140c8`, coveiro `cd2ff1f69396cac9`), extraídos em `%TEMP%\dc_tripo_prazo29`.
+- As 6 roupas agora têm forma própria (capa, chapéu de explorador, avental e óculos, capacete de mineiro, cartola, capa curta real) no lugar da troca de cor: `render_sprites.py --preset courier --anims mixamo\courier --hold mixamo\Hold.fbx --hd 1.5 --escala 1.25`, os 7 clipes do courier e a mesma altura (1,30 m, ppu 180). A `fantasma` continua shader.
+- `golem` e `golem_fim`: golem v2 com os cristais ciano nas costas (o ponto fraco, ×2 por trás). `--preset golem --anims mixamo\golem` e `--preset golem_fim --anims mixamo\golem_fim`. O brilho do ponto fraco da View (`WorldViewElenco.GolemWeak*`) foi para o centro dos cristais medido no quadro 0 do Idle: S (0, 143), W (13, 134), N (0, 118) px.
+- Conferência: `verify.sh full` OK (núcleo 175/175, EditMode 175/176 sem falha, build Windows, `-autoplay 30`) e fotos 540×960 do B2 (`-contract 40 -room B2 -bot -weapon 1 -guilda`) e das 6 roupas (`-contract 3 -bot -roupa <id>`) em `client/Builds/fotos_prazo29/`.
+
 O SHA dos PNG não é reprodutível bit a bit, porque o AA do Workbench varia alguns níveis entre renders (Forge §6). Registre o SHA da entrada e o do script.
 
 ## 6. Modelo de bloco por peça (copiar quando a linha do §2 não bastar)
