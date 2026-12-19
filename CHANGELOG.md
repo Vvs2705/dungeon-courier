@@ -3,6 +3,12 @@
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versões em [SemVer](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
+
+## [1.5.0] - 2026-12-18
+### Mudado
+- **Primeira versão para a Google Play:** `iap_google_play: true` no `config.json`, então no Android as compras vão à Google Play (preço da loja, "indisponível" para produto que não estiver na Play Console). PC e Editor seguem na loja falsa. Chaves do LevelPlay mantidas.
+- Versão 1.5.0 (versionCode 105009, era 104032 na 1.4.3-beta). AAB gerado por `Setup.BuildAndroidBundle`, assinado com a chave de upload, fora do git.
+
 ### Documentação
 - **Auditoria do GDD contra o código** (2026-10-25): o GDD ganhou o §0 "Estado real", com cada seção, o que foi feito, como e onde está no código, e as divergências (guilda com 8 níveis em vez de 5, 63 salas, FTUE com o ovo no C3, `seed_code_entered` → `code_start`, mascote descartado). Notas curtas nas seções que o jogo mudou.
 - Planos e relatórios já cumpridos (`CONTRATO_V01`, `CONTRATO_V1`, `CONTRATO_LANCAMENTO`, `CONTEUDO_REGIOES`, `BALANCE_REGIAO2-4`, `ASSETS`, `VIEW_SPRITES`, `VIEW_V1_MUNDO`) foram para `docs/historico/`, com um índice; o código continua citando-os pelo nome.

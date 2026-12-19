@@ -10,7 +10,7 @@
   "reroll_step": 60,
   "starter_after": 3,
   "config_url": "",
-  "iap_google_play": false,
+  "iap_google_play": true,
   "levelplay_app_key": "28bb8d98d",
   "levelplay_rewarded": "ilah7d1mcs7v1cno",
   "levelplay_interstitial": "cepd2rejxi2ykfxw"
